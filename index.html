@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tokoh Buku Petuk!</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    background: linear-gradient(#c2d9ff, #e9f3ff);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px 0;
+  }
+
+  .wrapper {
+    width: 380px;
+    background: rgba(255,255,255,0.4);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  .header {
+    text-align: center;
+    font-weight: 800;
+    color: #000;
+    font-size: 30px;
+    line-height: 1.3em;
+  }
+
+  .header img {
+    width: 60px;
+    float: right;
+    margin-top: -60px;
+  }
+
+  .search-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+  }
+
+  .search-box input {
+    width: 90%;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    outline: none;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+  }
+
+  .buttons button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .btn-blue {
+    background-color: #4e9be4;
+  }
+
+  .btn-orange {
+    background-color: #ff744d;
+  }
+
+  .book {
+    display: flex;
+    align-items: center;
+    background: rgba(255,255,255,0.6);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 8px;
+  }
+
+  .book img {
+    width: 75px;
+    height: 95px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 10px;
+  }
+
+  .info {
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+  }
+
+  .info b {
+    display: block;
+    margin-bottom: 3px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="header">
+      Tokoh buku<br>petuk!
+      <img src="https://cdn-icons-png.flaticon.com/512/29/29302.png" alt="books icon">
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Cari buku... 🔍">
+    </div>
+
+    <div class="buttons">
+      <button class="btn-blue">Produk terbaru</button>
+      <button class="btn-orange">Diskon 75%</button>
+    </div>
+
+    <div class="book">
+      <img src="https://i.imgur.com/FWRk1Sa.jpg" alt="Sagaraku">
+      <div class="info">
+        <b>Novel: Sagaraku</b>
+        genre: Romance <br>
+        Rp.350.000
+      </div>
+    </div>
+
+    <div class="book">
+      <img src="https://i.imgur.com/WrAkRZe.jpg" alt="Kekasihku">
+      <div class="info">
+        <b>Novel: Kekasihku</b>
+        genre: Romance <br>
+        Rp.500.000
+      </div>
+    </div>
+
+    <div class="book">
+      <img src="https://i.imgur.com/1bRzUyb.jpg" alt="Maaf">
+      <div class="info">
+        <b>Novel: Maaf</b>
+        genre: Sad <br>
+        Rp.286.000
+      </div>
+    </div>
+
+    <div class="book">
+      <img src="https://i.imgur.com/b0mS7rd.jpg" alt="SAYANG!!">
+      <div class="info">
+        <b>Novel: SAYANG!!</b>
+        genre: Sad <br>
+        Rp.200.000
+      </div>
+    </div>
+
+    <div class="book">
+      <img src="https://i.imgur.com/F3QW4qS.jpg" alt="Bersamamu">
+      <div class="info">
+        <b>Novel: Bersamamu</b>
+        genre: Sad <br>
+        Rp.600.000
+      </div>
+    </div>
+  </div>
+</body>
+</html>
